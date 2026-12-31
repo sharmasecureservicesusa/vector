@@ -1,12 +1,6 @@
 name: Release Suite
 
-on:
-  push:
-    tags:
-      - v0.*
-      - v1.*
-
-
+on: workflow_dispatch
 env:
   AUTOINSTALL: true
   VERBOSE: true
