@@ -4,11 +4,7 @@
 # This is a nighly flow as the cargo-flake run is time consuming.
 name: cargo_flake
 
-on:
-  workflow_dispatch:
-  schedule:
-    - cron: "0 0 * * *"
-
+on: workflow_dispatch
 env:
   AUTOINSTALL: true
   VERBOSE: true
