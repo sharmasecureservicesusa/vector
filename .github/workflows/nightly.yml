@@ -1,10 +1,6 @@
 name: nightly
 
-on:
-  workflow_dispatch:
-  schedule:
-    - cron: "0 4 * * *"
-
+on: workflow_dispatch
 env:
   AUTOINSTALL: true
   CHANNEL: nightly
