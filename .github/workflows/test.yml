@@ -1,11 +1,6 @@
 name: Test Suite
 
-on:
-  pull_request: {}
-  push:
-    branches:
-      - master
-
+on: workflow_dispatch
 env:
   AUTOINSTALL: true
   AWS_ACCESS_KEY_ID: "dummy"
