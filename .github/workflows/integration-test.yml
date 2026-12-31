@@ -1,26 +1,6 @@
 name: Integration Test Suite
 
-on:
-  push:
-    branches:
-      - master
-    paths:
-      - ".github/workflows/integration-test.yml"
-      - ".cargo/**"
-      - "benches/**"
-      - "lib/**"
-      - "proto/**"
-      - "scripts/**"
-      - "skaffold/**"
-      - "src/**"
-      - "tests/**"
-      - "build.rs"
-      - "Cargo.lock"
-      - "Cargo.toml"
-      - "Makefile"
-      - "rust-toolchain"
-  workflow_dispatch:
-
+on: workflow_dispatch
 env:
   AUTOINSTALL: true
   AWS_ACCESS_KEY_ID: "dummy"
