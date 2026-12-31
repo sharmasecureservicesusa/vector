@@ -7,11 +7,7 @@
 # Pretty URL for the published docs: https://rustdoc.vector.dev
 name: Publish Vector Rustdoc
 
-on:
-  push:
-    branches:
-      - master
-
+on: workflow_dispatch
 jobs:
   trigger-site-build:
     name: Trigger a build of Vector's Rustdoc site (hosted by Netlify)
